@@ -1,0 +1,162 @@
+[
+  {
+    "CustomerID":"SB1001",
+    "Name":"Ravi Kumar",
+    "Branch":"Hyderabad",
+    "AccountType":"Savings",
+    "Age":29,
+    "Balance":65000
+  },
+  {
+    "CustomerID":"SB1002",
+    "Name":"Priya Sharma",
+    "Branch":"Mumbai",
+    "AccountType":"Current",
+    "Age":34,
+    "Balance":182000
+  },
+  {
+    "CustomerID":"SB1003",
+    "Name":"Aman Verma",
+    "Branch":"Hyderabad",
+    "AccountType":"Savings",
+    "Age":26,
+    "Balance":8500
+  },
+  {
+    "CustomerID":"SB1004",
+    "Name":"Sara Khan",
+    "Branch":"Pune",
+    "AccountType":"Salary",
+    "Age":31,
+    "Balance":61000
+  },
+  {
+    "CustomerID":"SB1005",
+    "Name":"Kiran Rao",
+    "Branch":"Chennai",
+    "AccountType":"Savings",
+    "Age":28,
+    "Balance":76000
+  },
+  {
+    "CustomerID":"SB1006",
+    "Name":"Anita Desai",
+    "Branch":"Mumbai",
+    "AccountType":"Current",
+    "Age":45,
+    "Balance":240500
+  },
+  {
+    "CustomerID":"SB1007",
+    "Name":"Rahul Mehta",
+    "Branch":"Hyderabad",
+    "AccountType":"Salary",
+    "Age":38,
+    "Balance":54000
+  },
+  {
+    "CustomerID":"SB1008",
+    "Name":"Sneha Iyer",
+    "Branch":"Chennai",
+    "AccountType":"Savings",
+    "Age":24,
+    "Balance":12000
+  },
+  {
+    "CustomerID":"SB1009",
+    "Name":"Vikram Singh",
+    "Branch":"Pune",
+    "AccountType":"Current",
+    "Age":52,
+    "Balance":310000
+  },
+  {
+    "CustomerID":"SB1010",
+    "Name":"Divya Menon",
+    "Branch":"Hyderabad",
+    "AccountType":"Savings",
+    "Age":27,
+    "Balance":47500
+  },
+  {
+    "CustomerID":"SB1011",
+    "Name":"Arjun Nair",
+    "Branch":"Chennai",
+    "AccountType":"Salary",
+    "Age":33,
+    "Balance":88000
+  },
+  {
+    "CustomerID":"SB1012",
+    "Name":"Meera Joshi",
+    "Branch":"Pune",
+    "AccountType":"Savings",
+    "Age":41,
+    "Balance":125000
+  },
+  {
+    "CustomerID":"SB1013",
+    "Name":"Farhan Ali",
+    "Branch":"Mumbai",
+    "AccountType":"Current",
+    "Age":36,
+    "Balance":99000
+  },
+  {
+    "CustomerID":"SB1014",
+    "Name":"Lakshmi Reddy",
+    "Branch":"Hyderabad",
+    "AccountType":"Savings",
+    "Age":58,
+    "Balance":205000
+  },
+  {
+    "CustomerID":"SB1015",
+    "Name":"Rohit Gupta",
+    "Branch":"Mumbai",
+    "AccountType":"Salary",
+    "Age":30,
+    "Balance":43000
+  },
+  {
+    "CustomerID":"SB1016",
+    "Name":"Neha Kapoor",
+    "Branch":"Pune",
+    "AccountType":"Savings",
+    "Age":25,
+    "Balance":9800
+  },
+  {
+    "CustomerID":"SB1017",
+    "Name":"Suresh Babu",
+    "Branch":"Chennai",
+    "AccountType":"Current",
+    "Age":47,
+    "Balance":157000
+  },
+  {
+    "CustomerID":"SB1018",
+    "Name":"Pooja Patil",
+    "Branch":"Pune",
+    "AccountType":"Salary",
+    "Age":29,
+    "Balance":71000
+  },
+  {
+    "CustomerID":"SB1019",
+    "Name":"Imran Shaikh",
+    "Branch":"Mumbai",
+    "AccountType":"Savings",
+    "Age":39,
+    "Balance":36000
+  },
+  {
+    "CustomerID":"SB1020",
+    "Name":"Kavya Pillai",
+    "Branch":"Hyderabad",
+    "AccountType":"Savings",
+    "Age":23,
+    "Balance":5200
+  }
+]
