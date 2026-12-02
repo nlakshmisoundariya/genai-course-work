@@ -3,7 +3,7 @@ import os
 from dotenv import load_dotenv
 from openai import OpenAI
 load_dotenv(override=True)
-GROQ = "https://api.groq.ai/v1"
+GROQ = "https://api.groq.com/openai/v1"
 PROVIDERS = {
     "groq-small": (GROQ, "API_KEY", "openai/gpt-oss-20b"),
     "groq-large": (GROQ, "API_KEY", "openai/gpt-oss-120b"),
@@ -16,5 +16,5 @@ os.getenv("LOCAL_MODEL", "llama3.2:3b")),
 }
 def connect(name):
     url, key_name, model = PROVIDERS[name]
-    key = os.getenv(key_var) if key_var else "ollama"
+    key = os.getenv(key_name) if key_name else "ollama"
     return OpenAI(base_url=url, api_key=key), model

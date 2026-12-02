@@ -1,0 +1,177 @@
+profile,question,seconds,tokens_per_s,prompt_tokens,completion_tokens,answer
+groq-small,What is the difference between a savings account and a fixed deposit?,1.08,215,95,233,"**Savings account**
+- Open for everyday use.  
+- You can deposit and withdraw money at any time (ATM, online, teller).  
+- Interest is usually lower and paid monthly/quarterly.  
+- Minimum balance requirements vary; if you dip below it, you may pay a fee.  
+
+**Fixed deposit (term deposit)**
+- Money is locked in for a set period (e.g., 3, 6, 12 months).  
+- Higher, fixed interest rate that’s guaranteed for the term.  
+- Early withdrawal usually incurs a penalty or forfeits interest.  
+- Best for funds you don’t need immediately and want a guaranteed return.  
+
+In short: a savings account offers liquidity with lower rates; a fixed deposit offers higher, fixed rates but limits access until maturity."
+groq-small,What is the monthly EMI on a loan of Rs 10 lakh at 9% annual interest for 20 years?,1.24,660,106,820,"**Monthly EMI ≈ ₹ 9,000**
+
+**How it’s calculated**
+
+| Variable | Value | Explanation |
+|----------|-------|-------------|
+| Principal (P) | ₹10,00,000 | Rs 10 lakh |
+| Annual rate (R) | 9 % | |
+| Monthly rate (r) | 9 % ÷ 12 = 0.75 % = 0.0075 | |
+| Tenure (n) | 20 years × 12 months = 240 | |
+
+EMI formula  
+\[
+EMI = P \times \frac{r(1+r)^n}{(1+r)^n-1}
+\]
+
+Plugging in:
+
+1. \((1+r)^n = (1.0075)^{240} \approx 6.01\)
+2. \(r(1+r)^n = 0.0075 \times 6.01 \approx 0.0451\)
+3. Denominator \((1+r)^n-1 = 6.01-1 = 5.01\)
+4. EMI \(= 1,000,000 \times \frac{0.0451}{5.01} \approx 8,999.6\)
+
+So the monthly payment is **about ₹9,000**."
+groq-small,Explain KYC in two sentences to a first-time bank customer.,0.43,217,95,93,"KYC—Know‑Your‑Customer—is a process banks use to verify your identity so they can offer you services safely and comply with regulations. It involves submitting a photo ID, a proof of address, and sometimes a selfie or a short video, so we can confirm it’s really you opening an account."
+groq-small,I shared my OTP with a caller who said he was from the bank. What should I do right now?,0.85,458,104,387,"**Quick steps**
+
+1. **Don’t use the OTP again** – treat it as compromised.  
+2. **Change your login password** and any other PINs for the app/online banking.  
+3. **Call the bank’s official helpline** (e.g. 1800‑XXX‑XXXX or the number on the back of your card) and report the incident.  
+4. **Ask the bank to monitor and block any suspicious activity** on your account.  
+5. **Block the caller’s number** on your phone.  
+6. **Review recent transactions** and notify the bank if anything looks wrong.  
+
+**Remember:**  
+- The bank never asks for OTP over the phone.  
+- Keep all OTPs confidential.  
+- Use two‑factor authentication if available."
+groq-small,Translate into Hindi: 'Your fixed deposit matures next week.',0.67,371,95,248,आपका फिक्स्ड डिपॉज़िट अगले सप्ताह परिपक्व होगा।
+groq-large,What is the difference between a savings account and a fixed deposit?,1.19,304,95,362,"**Savings Account vs. Fixed Deposit**
+
+| Feature | Savings Account | Fixed Deposit (FD) |
+|---------|----------------|--------------------|
+| **Purpose** | Day‑to‑day transactions & easy access to funds | Earn higher interest by locking money for a set term |
+| **Liquidity** | Funds withdrawable anytime (subject to limits) | Money is locked for the agreed period; early withdrawal may incur penalties |
+| **Interest Rate** | Variable, usually lower (e.g., 3‑4% p.a.) | Fixed, higher (e.g., 5‑7% p.a.) and set at the time of opening |
+| **Interest Crediting** | Usually monthly/quarterly, calculated on daily balances | Paid at maturity or monthly/quarterly if you choose |
+| **Minimum Balance** | Often required (e.g., $500) to avoid fees | Minimum deposit varies by bank (e.g., $1,000) |
+| **Tenure** | No fixed term | Chosen term: 7 days to 5 years (or more) |
+| **Tax Treatment** | Interest taxable as regular income | Same tax rules, but you can claim tax deduction on interest up to the limit (per local law) |
+| **Typical Users** | Individuals needing regular access to cash | Those who can set aside money for a specific period and want better returns |
+
+**Bottom line:** Use a savings account for everyday cash flow and flexibility. Choose a fixed deposit when you can commit funds for a defined term and want a higher, guaranteed return."
+groq-large,What is the monthly EMI on a loan of Rs 10 lakh at 9% annual interest for 20 years?,2.32,382,106,885,"**EMI Calculation**
+
+- **Principal (P)** = ₹10,00,000  
+- **Annual interest rate** = 9 % → **Monthly rate (r)** = 9 % / 12 / 100 = **0.0075**  
+- **Loan tenure** = 20 years → **Number of months (n)** = 20 × 12 = **240**
+
+\[
+\text{EMI}= \frac{P \times r \times (1+r)^{n}}{(1+r)^{n}-1}
+\]
+
+\[
+(1+r)^{n} = (1.0075)^{240} \approx 6.02
+\]
+
+\[
+\text{EMI}= \frac{10,00,000 \times 0.0075 \times 6.02}{6.02-1}
+          \approx \frac{45,150}{5.02}
+          \approx **₹9,000 per month**
+\]
+
+So, the monthly EMI is **about ₹9,000**. (Rounded to the nearest rupee.)"
+groq-large,Explain KYC in two sentences to a first-time bank customer.,0.81,120,95,97,"KYC (Know Your Customer) is the process banks use to verify your identity and understand your financial activities, helping protect both you and the bank from fraud and illegal transactions. By providing a few documents—such as a photo ID and proof of address—you’ll meet the legal requirements and keep your account secure."
+groq-large,I shared my OTP with a caller who said he was from the bank. What should I do right now?,0.93,370,104,343,"**Act immediately:**
+
+1. **Call your bank’s official fraud hotline** (use the number on the back of your card or from the bank’s website—not the one the caller gave you).  
+2. Tell the representative you shared an OTP and that the call was unsolicited.  
+3. Ask them to **freeze or place a temporary hold** on your account while they investigate.  
+4. **Review recent transactions** in your banking app or online portal and report any unauthorized activity.  
+5. **Change your online‑banking passwords and any PINs** that might be linked to the compromised account.  
+6. **Enable additional security features** (e.g., two‑factor authentication, transaction alerts) if you haven’t already.
+
+**Prevent future fraud:** never share OTPs, passwords, or personal details with anyone who calls you. The bank will never ask for an OTP over the phone. If you’re ever unsure, hang up and call back using the official number."
+groq-large,Translate into Hindi: 'Your fixed deposit matures next week.',0.6,145,95,87,आपकी फिक्स्ड डिपॉज़िट अगले सप्ताह परिपक्व होगी।
+gemini,What is the difference between a savings account and a fixed deposit?,22.8,10,24,217,"The primary differences between a savings account and a fixed deposit (FD) are:
+
+*   **Liquidity:** A **Savings Account** offers instant access to your funds via ATMs or transfers. A **Fixed Deposit** locks your money for a set term (e.g., 6 months to 5 years).
+*   **Interest Rates:** **Savings Accounts** typically offer lower, variable interest rates. **Fixed Deposits** offer higher, guaranteed rates because you agree to leave the money untouched.
+*   **Deposits:** You can add or withdraw money from a **Savings Account** anytime. An **FD** usually requires a one-time lump sum deposit per account.
+*   **Penalties:** There are no penalties for withdrawing from a **Savings Account**. Withdrawing from an **FD** before the maturity date usually results in a penalty fee or a lower interest payout.
+
+**In short:** Use a **Savings Account** for daily expenses and emergencies, and a **Fixed Deposit** to earn higher returns on money you don’t need immediately."
+gemini,What is the monthly EMI on a loan of Rs 10 lakh at 9% annual interest for 20 years?,44.39,2,37,68,"Your monthly EMI will be **₹8,997**.
+
+**Breakdown:**
+*   **Principal:** ₹10,00,000
+*   **Interest Payable:** ₹11,59,280
+*   **Total Amount:** ₹21,59,280"
+gemini,Explain KYC in two sentences to a first-time bank customer.,37.76,1,24,51,"KYC, or ""Know Your Customer,"" is a mandatory process where the bank verifies your identity and address using official documents like a photo ID. This security measure helps protect your account from fraud and ensures the bank follows legal regulations to keep your money safe."
+gemini,I shared my OTP with a caller who said he was from the bank. What should I do right now?,44.61,3,33,134,"Take these steps **immediately**:
+
+1.  **Contact your bank:** Call the official fraud hotline (on the back of your card) to **freeze your accounts and cards** right away.
+2.  **Update Security:** Change your mobile banking password, transaction PIN, and any related login credentials.
+3.  **Report the Incident:** File a report with your local police or national cybercrime portal.
+4.  **Monitor:** Check your recent transactions for any unauthorized activity.
+
+**Important:** Your bank will **never** call you to ask for an OTP, password, or PIN. If someone asks for this information, hang up immediately."
+gemini,Translate into Hindi: 'Your fixed deposit matures next week.',20.08,1,23,15,आपकी सावधि जमा (FD) अगले सप्ताह पूरी हो रही है।
+openrouter,What is the difference between a savings account and a fixed deposit?,4.38,36,24,159,"The main differences are **liquidity** and **interest rates**:
+
+**1. Savings Account**
+*   **Liquidity:** High. You can withdraw or deposit money at any time without penalty.
+*   **Interest Rate:** Lower and variable (the bank can change it at any time).
+*   **Best for:** Emergency funds and everyday money you need easy access to.
+
+**2. Fixed Deposit (FD)**
+*   **Liquidity:** Low. Your money is locked for a specific period (tenure). Withdrawing early usually incurs a penalty.
+*   **Interest Rate:** Higher and fixed (the rate is guaranteed for the entire duration).
+*   **Best for:** Long-term savings where you do not need immediate access to the cash."
+openrouter,What is the monthly EMI on a loan of Rs 10 lakh at 9% annual interest for 20 years?,150.59,18,35,2739,"The monthly EMI on a loan of **₹10 lakh** at **9% annual interest** for **20 years** is approximately:
+
+**₹89,973 per month**
+
+Total interest paid over the tenure would be around **₹1.15 crore**."
+openrouter,Explain KYC in two sentences to a first-time bank customer.,1.71,144,37,246,"KYC stands for ""Know Your Customer,"" and it’s the process where we verify your identity—using things like a government ID and proof of address—to confirm you’re who you claim to be before opening an account or making transactions. This step helps protect both you and us from fraud and ensures compliance with legal requirements."
+openrouter,I shared my OTP with a caller who said he was from the bank. What should I do right now?,5.39,127,48,687,"Hang up immediately. Call your bank’s official fraud/support number (from the back of your card or their verified website) and report the incident. Request they freeze your account, reset your credentials, and flag any suspicious activity. 
+
+Never share your OTP with anyone—banks never ask for it over call, text, or email. Act fast to secure your account."
+openrouter,Translate into Hindi: 'Your fixed deposit matures next week.',72.82,13,23,951,आपका स्थिर जमा अगले सप्ताह में पूर्ण हो जाएगा।
+local,What is the difference between a savings account and a fixed deposit?,26.21,9,47,241,"As a retail bank assistant, I can explain the key differences between a savings account and a fixed deposit:
+
+**Savings Account:**
+
+1. Liquidity: Your money is readily accessible and can be withdrawn at any time.
+2. Interest Rate: Typically lower interest rates compared to fixed deposits.
+3. Flexibility: You can deposit and withdraw funds as needed.
+4. Minimum Balance Requirements: May have minimum balance requirements to avoid fees or earn interest.
+
+**Fixed Deposit (Time Deposit):**
+
+1. Liquidity: Your money is locked in for a fixed period, and early withdrawal may incur penalties or losses.
+2. Interest Rate: Typically higher interest rates compared to savings accounts, but for a fixed term.
+3. Fixed Term: You agree to keep your money locked in for a specific period, usually ranging from a few months to several years.
+4. Returns: You'll earn interest at a fixed rate, but you won't have access to your principal amount until the end of the fixed term.
+
+In summary, savings accounts offer easy access to your money, but with lower interest rates. Fixed deposits provide higher interest rates, but with restrictions on when and how you can access your money."
+local,What is the monthly EMI on a loan of Rs 10 lakh at 9% annual interest for 20 years?,14.93,11,59,163,"To calculate the monthly EMI, we can use the formula:
+
+EMI = (P * R * (1 + R)^N) / ((1 + R)^N - 1)
+
+Where:
+P = Loan Amount (Rs 10 lakh) = Rs 1,00,00,000
+R = Monthly Interest Rate (9%/year / 12 months/year) = 0.0075
+N = Number of payments (20 years * 12 months/year) = 240 months
+
+EMI ≈ Rs 81,491
+
+Please note that this calculation is an estimate and actual EMI may vary based on other factors, such as prepayment fees, and interest compounding. It's recommended to consult with a financial advisor or use a reliable EMI calculator for personalized results."
+local,Explain KYC in two sentences to a first-time bank customer.,6.31,11,48,69,"When you open a bank account with us, we need to verify who you are to ensure your safety and security, which is known as Know Your Customer (KYC). This involves providing identification documents, such as a passport or driver's license, and answering some personal questions to help us get to know you better and comply with regulatory requirements."
+local,I shared my OTP with a caller who said he was from the bank. What should I do right now?,4.58,11,56,52,"I can't provide guidance on sensitive information like OTPs. If you suspect you've shared your OTP with an impostor, please contact your bank's customer service immediately and report the incident. They can assist you in taking further action to protect your account."
+local,Translate into Hindi: 'Your fixed deposit matures next week.',1.76,11,46,20,आपका निश्चित जमा अगले सप्ताह मature होगा।
