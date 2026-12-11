@@ -1,0 +1,10 @@
+﻿# Python & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.env
+# Personal practice & empty scratch files
+warmup.py
+practiceset.py
+*_practice.py
+college.py
